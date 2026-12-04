@@ -2,11 +2,16 @@
 
 Mesleğin ne olursa olsun (öğretmen, mimar, muhasebeci, avukat, patent vekili, veri analisti, yazılımcı) iyi iş aynı 9 adımla yapılır. Bu klasör o iskelettir: bir "101". Kendi işine göre adım, doküman ve denetçi ekleyip çıkarabilirsin.
 
+**Videoda adım adım:** Bu şablon *Claude Code Masterclass 101* serisinde anlatılıyor.
+- [Bölüm 2 · İskelet: CLAUDE.md, klasörler ve izinler](https://youtu.be/jJ06ThZRNmA)
+- [Bölüm 3 · İskeleti kurmak: `/iskelet-kur`](https://youtu.be/IFKWfJrmXkk)
+- Kursun bütün bölümleri ve her bölümün sonundaki dosyalar: [claude-code-101](https://github.com/vbgurcan/claude-code-101) · Kanal: [YouTube](https://www.youtube.com/@volkan-barbaros-gurcan)
+
 ## Nasıl başlarım?
 
 1. Bu sayfada **Code → Download ZIP** ile şablonu indir ve ZIP'i aç.
 2. Açılan klasörü projelerini tuttuğun yere taşı ve adını işine göre değiştir: küçük harf, tire, boşluk ve Türkçe karakter yok (ör. `ekim-giderleri`). Şablonun kendisinde çalışma; her yeni iş için yeni bir kopya aç.
-3. Klasörü Claude Code'da aç: masaüstü uygulamasında **Code** sekmesi → **Choose folder** (VS Code eklentisi ya da terminaldeki `claude` da aynı klasörle çalışır).
+3. Klasörü Claude Code'da aç: masaüstü uygulamasında **Code** sekmesi → mesaj kutusunun altındaki klasör düğmesi → **Open folder…** (VS Code eklentisi ya da terminaldeki `claude` da aynı klasörle çalışır).
 4. `/iskelet-kur` yaz. Claude sana işini tek tek soracak, amaç dosyasını ve `CLAUDE.md`'yi senin işine göre dolduracak.
 5. Ham malzemeni `girdiler/` klasörüne, gizli belgelerini `ozel/` klasörüne koy. İkisi de GitHub'a gitmez.
 6. Dokuz adımla devam et: önce ihtiyaçlar (`docs/01-ihtiyaclar.md`), sonra riskler, yapı, kurallar, plan. Teslimden önce denetçileri çalıştır.
@@ -52,3 +57,11 @@ ciktilar/          Teslim edilenler
 ## İzinler
 
 `.claude/settings.json` güvenli bir başlangıç sunar: Claude dosyaları sormadan okuyabilir, `docs/` ve `ciktilar/` altında düzenleme yapabilir; silme, internete erişme ve `git push` için her seferinde sorar; `girdiler/` klasörünü değiştirmesi ve `.env` dosyalarını okuması yasaktır. İhtiyacına göre bu dosyayı düzenleyebilir ya da `/permissions` ile değiştirebilirsin.
+
+## Hata ve öneri
+
+Bir hata görürsen ya da şablona bir öneri getirmek istersen **Issues** sekmesinden yazabilirsin. Şablon bilerek küçük tutuluyor: her mesleğe uyan ortak iskelet burada, mesleğe özel eklemeler senin kopyanda.
+
+## In English
+
+A starter folder for doing any kind of work with Claude Code in nine steps: goals, requirements with acceptance criteria, risks, structure, rules, decisions, plans, build, review and lessons. It ships with a `CLAUDE.md`, four read-only reviewer subagents (consistency, docs, security, tests), a safe `settings.json` and an `/iskelet-kur` skill that interviews you and fills in the project goal. Raw inputs (`girdiler/`) and private files (`ozel/`) never leave your machine. The docs are in Turkish; the step-by-step course is on the YouTube channel above.
